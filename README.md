@@ -16,7 +16,7 @@
 
 | Platform | File | Size | Download |
 | :--- | :--- | :---: | :---: |
-| **Windows (x64)** | `Media-Player-Setup-1.0.0.exe` | 119.3 MB | [**Download for Windows**](https://github.com/karimuq/Media-player/raw/main/Media-Player-Setup-1.0.0.exe) |
+| **Windows (x64)** | `Media-Player-Setup-1.0.0.exe` | 113.5 MB | [**Download for Windows**](https://github.com/karimuq/Media-player/raw/main/Media-Player-Setup-1.0.0.exe) |
 | **Android** | `Media-Player-1.0.0.apk` | 16.5 MB | [**Download for Android**](https://github.com/karimuq/Media-player/raw/main/Media-Player-1.0.0.apk) |
 
 > **Installation Notes**
